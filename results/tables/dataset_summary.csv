@@ -1,0 +1,11 @@
+quantity,value
+people in the network,187.0
+subjects with judgments,100.0
+judgments per subject,870.0
+judged pairs per subject,435.0
+subjects with fMRI,43.0
+faces per fMRI subject,22.0
+face pairs per fMRI subject,231.0
+share of judged pairs that are friends (mutual nomination),0.14466666666666667
+share of judged pairs that are ties (nomination in either direction),0.22889655172413792
+share of 'yes' judgments,0.08412643678160919
